@@ -1,0 +1,31 @@
+C:\Users\Casper\Desktop\NotDefteri\not defteri\not defyeri\bin\Debug\not defyeri.exe.config
+C:\Users\Casper\Desktop\NotDefteri\not defteri\not defyeri\bin\Debug\not defyeri.exe
+C:\Users\Casper\Desktop\NotDefteri\not defteri\not defyeri\bin\Debug\not defyeri.pdb
+C:\Users\Casper\Desktop\NotDefteri\not defteri\not defyeri\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Casper\Desktop\NotDefteri\not defteri\not defyeri\bin\Debug\System.Buffers.dll
+C:\Users\Casper\Desktop\NotDefteri\not defteri\not defyeri\bin\Debug\System.IO.Pipelines.dll
+C:\Users\Casper\Desktop\NotDefteri\not defteri\not defyeri\bin\Debug\System.Memory.dll
+C:\Users\Casper\Desktop\NotDefteri\not defteri\not defyeri\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\Casper\Desktop\NotDefteri\not defteri\not defyeri\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Casper\Desktop\NotDefteri\not defteri\not defyeri\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\Casper\Desktop\NotDefteri\not defteri\not defyeri\bin\Debug\System.Text.Json.dll
+C:\Users\Casper\Desktop\NotDefteri\not defteri\not defyeri\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Casper\Desktop\NotDefteri\not defteri\not defyeri\bin\Debug\System.ValueTuple.dll
+C:\Users\Casper\Desktop\NotDefteri\not defteri\not defyeri\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\Casper\Desktop\NotDefteri\not defteri\not defyeri\bin\Debug\System.Buffers.xml
+C:\Users\Casper\Desktop\NotDefteri\not defteri\not defyeri\bin\Debug\System.IO.Pipelines.xml
+C:\Users\Casper\Desktop\NotDefteri\not defteri\not defyeri\bin\Debug\System.Memory.xml
+C:\Users\Casper\Desktop\NotDefteri\not defteri\not defyeri\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\Casper\Desktop\NotDefteri\not defteri\not defyeri\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Casper\Desktop\NotDefteri\not defteri\not defyeri\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\Casper\Desktop\NotDefteri\not defteri\not defyeri\bin\Debug\System.Text.Json.xml
+C:\Users\Casper\Desktop\NotDefteri\not defteri\not defyeri\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Casper\Desktop\NotDefteri\not defteri\not defyeri\bin\Debug\System.ValueTuple.xml
+C:\Users\Casper\Desktop\NotDefteri\not defteri\not defyeri\obj\Debug\not defyeri.csproj.AssemblyReference.cache
+C:\Users\Casper\Desktop\NotDefteri\not defteri\not defyeri\obj\Debug\not_defyeri.Form1.resources
+C:\Users\Casper\Desktop\NotDefteri\not defteri\not defyeri\obj\Debug\not_defyeri.Properties.Resources.resources
+C:\Users\Casper\Desktop\NotDefteri\not defteri\not defyeri\obj\Debug\not defyeri.csproj.GenerateResource.cache
+C:\Users\Casper\Desktop\NotDefteri\not defteri\not defyeri\obj\Debug\not defyeri.csproj.CoreCompileInputs.cache
+C:\Users\Casper\Desktop\NotDefteri\not defteri\not defyeri\obj\Debug\not defyeri.csproj.CopyComplete
+C:\Users\Casper\Desktop\NotDefteri\not defteri\not defyeri\obj\Debug\not defyeri.exe
+C:\Users\Casper\Desktop\NotDefteri\not defteri\not defyeri\obj\Debug\not defyeri.pdb
